@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Tech Emporium",
+    "category": "Electronics",
+    "description": "Your one-stop shop for the latest gadgets and accessories."
+  },
+  {
+    "name": "Fashion Forward",
+    "category": "Clothing",
+    "description": "Stay ahead of the trends with our modern and stylish apparel."
+  },
+  {
+    "name": "Gourmet Grocers",
+    "category": "Food & Beverage",
+    "description": "Artisanal foods and beverages from around the world."
+  },
+  {
+    "name": "Home Haven",
+    "category": "Home Goods",
+    "description": "Everything you need to make your house a home."
+  },
+  {
+    "name": "Book Nook",
+    "category": "Books",
+    "description": "A cozy corner for book lovers to find their next great read."
+  },
+  {
+    "name": "Auto Aces",
+    "category": "Automotive",
+    "description": "Quality parts and accessories for all your automotive needs."
+  },
+  {
+    "name": "Pet Palace",
+    "category": "Pet Supplies",
+    "description": "Everything your furry, feathered, or scaly friend could ever want."
+  },
+  {
+    "name": "Health Hub",
+    "category": "Health & Wellness",
+    "description": "Your partner in health, offering a wide range of wellness products."
+  },
+  {
+    "name": "Toy Trove",
+    "category": "Toys & Games",
+    "description": "A treasure trove of toys and games for kids of all ages."
+  },
+  {
+    "name": "Garden Giants",
+    "category": "Gardening",
+    "description": "Helping you cultivate the garden of your dreams."
+  },
+  {
+    "name": "Music Mania",
+    "category": "Music",
+    "description": "Instruments, accessories, and sheet music for musicians of all levels."
+  },
+  {
+    "name": "Movie Magic",
+    "category": "Movies & TV",
+    "description": "The latest blockbusters and timeless classics on DVD and Blu-ray."
+  },
+  {
+    "name": "Artisan Alley",
+    "category": "Handmade Goods",
+    "description": "Unique, handcrafted items from talented artisans."
+  },
+  {
+    "name": "Computer Central",
+    "category": "Computers",
+    "description": "The latest in desktop and laptop computers and accessories."
+  },
+  {
+    "name": "Phone Phanatics",
+    "category": "Mobile Phones",
+    "description": "The newest smartphones and mobile accessories."
+  },
+  {
+    "name": "Camera Castle",
+    "category": "Cameras",
+    "description": "A wide selection of cameras and photography equipment."
+  },
+  {
+    "name": "Software Source",
+    "category": "Software",
+    "description": "The latest software for work, play, and everything in between."
+  },
+  {
+    "name": "Appliance Avenue",
+    "category": "Appliances",
+    "description": "A wide selection of home and kitchen appliances."
+  },
+  {
+    "name": "Furniture Fusion",
+    "category": "Furniture",
+    "description": "Stylish and functional furniture for every room in your home."
+  },
+  {
+    "name": "Decor Direct",
+    "category": "Home Decor",
+    "description": "The perfect finishing touches to make your house a home."
+  },
+  {
+    "name": "Kitchen Kingdom",
+    "category": "Kitchenware",
+    "description": "Everything you need to equip your kitchen like a pro."
+  },
+  {
+    "name": "Bed & Bath Boutique",
+    "category": "Bed & Bath",
+    "description": "Luxurious linens and stylish accessories for your bed and bath."
+  },
+  {
+    "name": "Lighting Loft",
+    "category": "Lighting",
+    "description": "A wide selection of lighting fixtures to brighten up your home."
+  },
+  {
+    "name": "Flooring Factory",
+    "category": "Flooring",
+    "description": "A wide selection of flooring options to suit any style and budget."
+  },
+  {
+    "name": "Hardware Harbor",
+    "category": "Hardware",
+    "description": "All the tools and hardware you need for your next DIY project."
+  },
+  {
+    "name": "Paint Place",
+    "category": "Paint",
+    "description": "A wide selection of paints and supplies to bring your vision to life."
+  },
+  {
+    "name": "Plumbing Pros",
+    "category": "Plumbing",
+    "description": "All the plumbing supplies you need for your next project."
+  },
+  {
+    "name": "Electrical Emporium",
+    "category": "Electrical",
+    "description": "All the electrical supplies you need for your next project."
+  },
+  {
+    "name": "Building Blocks",
+    "category": "Building Supplies",
+    "description": "All the building supplies you need for your next project."
+  },
+  {
+    "name": "Window World",
+    "category": "Windows & Doors",
+    "description": "A wide selection of windows and doors to suit any style and budget."
+  },
+  {
+    "name": "Roofing Realm",
+    "category": "Roofing",
+    "description": "All the roofing supplies you need for your next project."
+  },
+  {
+    "name": "Siding Source",
+    "category": "Siding",
+    "description": "A wide selection of siding options to suit any style and budget."
+  },
+  {
+    "name": "Insulation Station",
+    "category": "Insulation",
+    "description": "All the insulation supplies you need for your next project."
+  },
+  {
+    "name": "Drywall Depot",
+    "category": "Drywall",
+    "description": "All the drywall supplies you need for your next project."
+  },
+  {
+    "name": "Ceiling City",
+    "category": "Ceilings",
+    "description": "A wide selection of ceiling options to suit any style and budget."
+  },
+  {
+    "name": "Countertop Corner",
+    "category": "Countertops",
+    "description": "A wide selection of countertop options to suit any style and budget."
+  },
+  {
+    "name": "Cabinet Castle",
+    "category": "Cabinets",
+    "description": "A wide selection of cabinet options to suit any style and budget."
+  },
+  {
+    "name": "Appliance Ally",
+    "category": "Appliances",
+    "description": "A wide selection of home and kitchen appliances."
+  },
+  {
+    "name": "Baby Bliss",
+    "category": "Baby",
+    "description": "Everything you need for your little one."
+  },
+  {
+    "name": "Beauty Boutique",
+    "category": "Beauty",
+    "description": "A wide selection of beauty products to help you look and feel your best."
+  },
+  {
+    "name": "Fragrance Foundry",
+    "category": "Fragrance",
+    "description": "A wide selection of fragrances for men and women."
+  },
+  {
+    "name": "Jewelry Junction",
+    "category": "Jewelry",
+    "description": "A wide selection of jewelry to suit any style and budget."
+  },
+  {
+    "name": "Watch Warehouse",
+    "category": "Watches",
+    "description": "A wide selection of watches to suit any style and budget."
+  },
+  {
+    "name": "Shoe Shrine",
+    "category": "Shoes",
+    "description": "A wide selection of shoes for men, women, and children."
+  },
+  {
+    "name": "Handbag Haven",
+    "category": "Handbags",
+    "description": "A wide selection of handbags to suit any style and budget."
+  },
+  {
+    "name": "Accessory Alcove",
+    "category": "Accessories",
+    "description": "The perfect finishing touches to complete your look."
+  },
+  {
+    "name": "Lingerie Loft",
+    "category": "Lingerie",
+    "description": "A wide selection of lingerie to suit any style and budget."
+  },
+  {
+    "name": "Swimwear Shack",
+    "category": "Swimwear",
+    "description": "A wide selection of swimwear for men, women, and children."
+  },
+  {
+    "name": "Sporting Goods Store",
+    "category": "Sporting Goods",
+    "description": "Everything you need to get in the game."
+  },
+  {
+    "name": "Outdoor Outfitters",
+    "category": "Outdoor",
+    "description": "Everything you need for your next outdoor adventure."
+  }
+]
